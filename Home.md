@@ -6,29 +6,6 @@ R package to power-up data science analysis based on learned techniques in the F
 
 The premise of this package is gathering a set of R functions that helps FGV MBA's students performing repetitive activities during the following steps: **Data Cleaning**, **Data Enhancements**, **Data Preparation**... and more!
 
-All functions and resources available in this package was inspired on the **Business Analytics and Big Data** classes, where the following Professors shed some light into our minds: 
-
-|Name (Discipline)|Assignment Repository|
-|---|---|
-|**Gustavo Mirapalheta**</br>(Exploratory Data Analysis)|:octocat: [https://github.com/ldaniel/Exploratory-Data-Analysis]|
-|**João Rafael Dias**</br>(Predictive Analytics)|:octocat: [https://github.com/ldaniel/Predictive-Analytics]|
-|**Eduardo Francisco**</br>(Spatial statistics)|:octocat: [https://github.com/ldaniel/Spatial-Statistics]|
-|**Rafael Scopel**</br>(Time Series Analysis)|:octocat: [https://github.com/ldaniel/Time-Series-Analysis]|
-|**Rodrigo Togneri**</br>(Matrix Methods and Cluster Analysis)|:octocat: [https://github.com/ldaniel/Matrix-Methods-Cluster-Analysis]|
-
-Thank you all for that! :smile:
-
-# Contributors
-
-Special thanks to these awesome contributors: [**@Daniel**](https://github.com/DanielFCampos), [**@Rodrigo**](https://github.com/RodriGonca) e [**@Ygor**](https://github.com/ygorlima1), who shared a lot of time and dedication to achieve such great work! :punch:
-
-|Profile|Contributor|E-mail|
-|---|---|---|
-|<a href="https://github.com/DanielFCampos"><img src="https://avatars2.githubusercontent.com/u/31582602?s=460&v=4" title="DanielFCampos" width="80" height="80"></a>|Daniel Campos|[(daniel.ferraz.campos@gmail.com)](daniel.ferraz.campos@gmail.com)|
-|<a href="https://github.com/ldaniel"><img src="https://avatars2.githubusercontent.com/u/205534?s=460&v=4" title="ldaniel" width="80" height="80"></a>|Leandro Daniel|[(contato@leandrodaniel.com)](contato@leandrodaniel.com)|
-|<a href="https://github.com/RodriGonca"><img src="https://avatars2.githubusercontent.com/u/50252438?s=460&v=4" title="RodriGonca" width="80" height="80"></a>|Rodrigo Goncalves|[(rodrigo.goncalves@me.com)](rodrigo.goncalves@me.com)|
-|<a href="https://github.com/ygorlima1"><img src="https://avatars2.githubusercontent.com/u/52429828?s=460&v=4" title="ygorlima1" width="80" height="80"></a>|Ygor Lima|[(ygor_redesocial@hotmail.com)](ygor_redesocial@hotmail.com)|
-
 # Installation
 
 To get the current development version from github:
